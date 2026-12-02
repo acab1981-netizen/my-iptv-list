@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "min_app_version_code": 1,
+  "update_interval_hours": 6,
+  "playlists": [
+    {
+      "name": "Основной автообновляемый лист",
+      "url": "./playlist.m3u",
+      "is_primary": true
+    }
+  ],
+  "playlist_url": "./playlist.m3u",
+  "playlist_hash": "821ae2edaeb4",
+  "epg_url": "https://iptv-org.github.io/epg/guides/ru.xml",
+  "channels_count": 1240,
+  "updated_at": "2026-12-02 21:24 UTC"
+}
