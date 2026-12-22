@@ -10,8 +10,8 @@
     }
   ],
   "playlist_url": "./playlist.m3u",
-  "playlist_hash": "30852b5c8e8e",
+  "playlist_hash": "9c6f51958f0d",
   "epg_url": "https://iptv-org.github.io/epg/guides/ru.xml",
-  "channels_count": 1570,
-  "updated_at": "2026-12-21 23:55 UTC"
+  "channels_count": 1581,
+  "updated_at": "2026-12-22 04:50 UTC"
 }
